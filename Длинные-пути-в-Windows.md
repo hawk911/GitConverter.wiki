@@ -10,7 +10,7 @@
 * Включите политику, переведя ее в состояние `Enabled`
 * Сохраните изменения
 
-## Решения для тех у кого Windows 10 Pro и ниже
+## Решения для тех у кого Windows 10 Home и ниже
 
 * Запустите редактор реестра `regedit.exe`
 * Перейдите в ветку `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Policies`
